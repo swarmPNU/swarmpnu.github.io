@@ -372,6 +372,24 @@ nav a.active::after {
     color: #0b4a8b;
 }
 
+/* =========================================================
+   SUBTITLE
+========================================================= */
+
+.paper-subtitle {
+    color: #4f5962;
+
+    font-size: 14.5px;
+    font-weight: 500;
+    font-style: italic;
+
+    line-height: 1.55;
+
+    letter-spacing: -0.15px;
+
+    margin-top: -4px;
+    margin-bottom: 8px;
+}
 
 /* =========================================================
    UNDER REVIEW
@@ -639,6 +657,10 @@ footer {
 
     .paper-title {
         font-size: 16px;
+    }
+    
+    .paper-subtitle {
+        font-size: 13.5px;
     }
 
     .paper-authors,
@@ -984,6 +1006,21 @@ function createPublicationItem(p) {
 
     item.appendChild(titleRow);
 
+    /* =====================================================
+       SUBTITLE
+    ===================================================== */
+
+    if (p.subtitle) {
+
+        const subtitle = document.createElement("div");
+
+        subtitle.className = "paper-subtitle";
+
+        subtitle.textContent = p.subtitle;
+
+        item.appendChild(subtitle);
+
+    }
 
     /* =====================================================
        AUTHORS
