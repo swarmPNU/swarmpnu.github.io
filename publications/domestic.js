@@ -3,7 +3,7 @@ const domesticPublications = [
 {
     year: 2025,
     title: "높은 주파수 선택도와 광대역 흡수 성능을 가지는 24 GHz 대역 라조버 설계",
-    title: "Design of a 24 GHz Band Rasorber with High Frequency Selectivity and Broadband Absorption Performance",
+    subtitle: "Design of a 24 GHz Band Rasorber with High Frequency Selectivity and Broadband Absorption Performance",
     authors: "S. Kim, N. Ha, and S. Kim",
     journal: "Journal of Korean Institute of Electromagnetic Engineering and Science, vol. 36, no. 4, pp. 362–373, Apr. 2025."
 },
