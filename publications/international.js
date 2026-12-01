@@ -96,7 +96,8 @@ const internationalPublications = [
     year: 2026,
     title: "Effect of Specimen Surface-area-to-volume Ratio on the Total Mass Loss of Cured Polymers in Vacuum Outgassing Tests",
     authors: "J. Seok, H. Roh, G. Lee, W. Cho, J. Seo, B. Park, S. Kim, M. Lim, G. Kim, Y. Kim",
-    journal: "Polymer Testing, vol.165, no.109451, Nov. 2026."
+    journal: "Polymer Testing, vol.165, no.109451, Nov. 2026.",
+    doi: "10.1016/j.polymertesting.2026.109451"
 },
 
 {
@@ -110,7 +111,8 @@ const internationalPublications = [
     year: 2026,
     title: "Dual-Polarized Reconfigurable Reflectarray Fed by a Bull’s Eye Aperture Antenna With Continuous Reflection-Type Phase Shifter",
     authors: "E. Park, N. Ha, G. Kim, H. Jeong, and S. Kim",
-    journal: "IEEE Transactions on Antennas and Propagation, Sep. 2026."
+    journal: "IEEE Transactions on Antennas and Propagation, Sep. 2026.",
+    doi: "10.1109/TAP.2026.3749007"
 },
 
 {
@@ -118,7 +120,7 @@ const internationalPublications = [
     title: "Janus Metasurface Breaking Polarization Symmetry: Surface-Modulated Electromagnetic Wave Radiation with Coexistent Linear and Circular Polarization",
     authors: "A. Parameswaran, H. Kim, and S. Kim",
     journal: "IEEE Transactions on Antennas and Propagation, Aug. 2026.",
-    url: "https://arxiv.org/abs/2512.15045"
+    doi: "10.1109/TAP.2026.3735043"
 },
 
 {
@@ -226,7 +228,8 @@ const internationalPublications = [
     year: 2025,
     title: "Design and Analysis of an Ultra-Wideband Multi-Pyramidal Magnetic Absorber Using an Equivalent Circuit Model",
     authors: "A. Parameswaran, N. Ha, S. Kim, S. Kwon, B. Park, and S. Kim",
-    journal: "IEEE Open Journal of Antennas and Propagation, vol. 6, no. 1, pp. 88–97, Feb. 2025."
+    journal: "IEEE Open Journal of Antennas and Propagation, vol. 6, no. 1, pp. 88–97, Feb. 2025.",
+    doi: "10.1109/OJAP.2024.3467342"
 },
 
 
@@ -262,7 +265,8 @@ const internationalPublications = [
     year: 2024,
     title: "Design and Analysis of Ultra-Wideband Multi-Layered Electromagnetic Absorber Using Carbonyl Iron Magnetic Substrate and Planar Periodic Conductive Structure for mmWave Applications",
     authors: "N. Ha, G. Kim, H. Kim, S. Kwon, B. Park, and S. Kim",
-    journal: "IEEE Transactions on Antennas and Propagation, vol. 72, no. 2, pp. 1648–1660, Feb. 2024."
+    journal: "IEEE Transactions on Antennas and Propagation, vol. 72, no. 2, pp. 1648–1660, Feb. 2024.",
+    doi: "10.1109/TAP.2023.3348938"
 },
 
 {
@@ -290,7 +294,8 @@ const internationalPublications = [
     year: 2023,
     title: "A Hole-Patterned Carbonyl Iron Powder/Epoxy Composite Millimeter-Wave Electromagnetic Absorber Operating at the Ka-Band",
     authors: "N. Ha, G. Kim, S. J. Kwon, S. H. Ryu, B. Park, and S. Kim",
-    journal: "IEEE Transactions on Electromagnetic Compatibility, vol. 65, no. 4, pp. 997–1007, Aug. 2023."
+    journal: "IEEE Transactions on Electromagnetic Compatibility, vol. 65, no. 4, pp. 997–1007, Aug. 2023.",
+    doi: "10.1109/TEMC.2023.3269853"
 },
 
 {
