@@ -94,6 +94,13 @@ const internationalPublications = [
 
 {
     year: 2026,
+    title: "Effect of Specimen Surface-area-to-volume Ratio on the Total Mass Loss of Cured Polymers in Vacuum Outgassing Tests",
+    authors: "J. Seok, H. Roh, G. Lee, W. Cho, J. Seo, B. Park, S. Kim, M. Lim, G. Kim, Y. Kim",
+    journal: "Polym. Test.."
+},
+
+{
+    year: 2026,
     title: "Floquet-Engineered Resistor-Free Ferrite Metasurface for Triple-Functional Automotive Radar and Vehicular IoT Applications",
     authors: "S. H. Kim, N. Ha, J. Kim, S. Kwon, H. Lee, B. Park, and S. Kim",
     journal: "IEEE Transactions on Vehicular Technology."
