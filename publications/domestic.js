@@ -18,8 +18,8 @@ const domesticPublications = [
 
 {
     year: 2024,
-    title: "Design of a High-Gain Patch Antenna Integrated with a 3D Printed Inverted Pyramidal GRIN Lens for mmWave Communications",
-    subtitle: "mmWave 대역 통신을 위한 3D 인쇄된 역피라미드형 GRIN 렌즈와 통합된 고이득 패치 안테나 설계",
+    title: "mmWave 대역 통신을 위한 3D 인쇄된 역피라미드형 GRIN 렌즈와 통합된 고이득 패치 안테나 설계",
+    subtitle: "Design of a High-Gain Patch Antenna Integrated with a 3D Printed Inverted Pyramidal GRIN Lens for mmWave Communications",
     authors: "J. Jo, N. Ha, and S. Kim",
     journal: "Journal of Korean Institute of Electromagnetic Engineering and Science, vol. 35, no. 4, Apr. 2024."
 },
