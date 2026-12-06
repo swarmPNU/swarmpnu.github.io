@@ -49,6 +49,7 @@ const internationalPublications = [
     title: "Transformer-Hypernetwork-Controlled Deep-Unfolded Phase-Aware Channel Estimation Refinement for Phase-Drift-Robust Backscatter Links",
     authors: "H. Ryu, N. Ha, and S. Kim",
     journal: "arXiv, Jul. 2026.",
+    underReview: true,
     doi: "10.48550/arXiv.2606.31400"
 },
 
