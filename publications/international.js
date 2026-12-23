@@ -105,7 +105,8 @@ const internationalPublications = [
     year: 2026,
     title: "Floquet-Engineered Resistor-Free Ferrite Metasurface for Triple-Functional Automotive Radar and Vehicular IoT Applications",
     authors: "S. H. Kim, N. Ha, J. Kim, S. Kwon, H. Lee, B. Park, and S. Kim",
-    journal: "IEEE Transactions on Vehicular Technology."
+    journal: "IEEE Transactions on Vehicular Technology, Dec. 2026.",
+       doi: "10.1109/TVT.2026.3765492"
 },
 
 {
