@@ -121,7 +121,7 @@ const internationalPublications = [
     year: 2026,
     title: "Janus Metasurface Breaking Polarization Symmetry: Surface-Modulated Electromagnetic Wave Radiation with Coexistent Linear and Circular Polarization",
     authors: "A. Parameswaran, H. Kim, and S. Kim",
-    journal: "IEEE Transactions on Antennas and Propagation, Aug. 2026.",
+    journal: "IEEE Transactions on Antennas and Propagation, vol.74, no.12, pp.11589-11602, Dec. 2026.",
     doi: "10.1109/TAP.2026.3735043"
 },
 
